@@ -1,11 +1,12 @@
-# 🐶 Dog Fed? — an NFC tag that stops double feeding
+# Ranger — an NFC tag that stops double feeding
 
 Stick an NFC tag by the dog food. When anyone taps it with their phone:
 
 - **If this meal hasn't been given yet:** it's logged, and the whole family gets a notification like
-  *"Breakfast done ✅ — Mom fed Rex breakfast at 7:12 AM"*.
+  *"Breakfast done — Mom fed Ranger breakfast at 7:12 AM"*.
 - **If this meal was already given:** the phone shows a big red **🛑 Already fed!** with who fed him and when. Nothing is sent.
-- Feedings before 3 PM count as **breakfast** and later ones as **dinner**. You can change the hour during setup.
+- **Everything resets at 9 PM every day.** Taps from 9 PM until 3 PM count as **breakfast**; 3 PM to 9 PM is **dinner**.
+  You can change the dinner hour during setup.
 - Tapped by mistake? Press **Undo** and the family is told the dog has *not* been fed.
 
 No account and no app to build. Notifications go through [ntfy](https://ntfy.sh), a free push-notification service.
@@ -21,7 +22,7 @@ https://joshuades47.github.io/a06/dog-fed/
 ```
 
 ### 2. Create your tag link
-Open that address on your phone. Enter the dog's name. It makes a **private family channel** and shows the
+Open that address on your phone. Ranger's name is already filled in. It makes a **private family channel** and shows the
 link to put on the tag. That link is your "NFC file".
 
 ### 3. Write the link to the NFC tag
